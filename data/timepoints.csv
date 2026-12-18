@@ -1,0 +1,45 @@
+"subject","session","prior_missions","timecode","months_to_launch","months_from_return"
+"COS01","ses-01",2,"pre",2.1,NA
+"COS01","ses-02",2,"short-term FU",NA,7.1
+"COS01","ses-03",2,"long-term FU",NA,36.7
+"COS02","ses-01",3,"pre",4.2,NA
+"COS02","ses-02",3,"short-term FU",NA,6.9
+"COS02","ses-03",3,"long-term FU",NA,16.9
+"COS02","ses-03",4,"pre",3.1,NA
+"COS02","ses-04",4,"short-term FU",NA,5.6
+"COS02","ses-05",4,"long-term FU",NA,69.9
+"COS03","ses-01",0,"pre",3.9,NA
+"COS03","ses-02",0,"short-term FU",NA,5.8
+"COS03","ses-03",0,"long-term FU",NA,62.8
+"COS04","ses-01",2,"pre",4.9,NA
+"COS04","ses-02",2,"short-term FU",NA,6.5
+"COS04","ses-03",2,"long-term FU",NA,16.5
+"COS04","ses-03",3,"pre",6,NA
+"COS04","ses-04",3,"short-term FU",NA,7
+"COS04","ses-05",3,"long-term FU",NA,29.4
+"COS05","ses-01",3,"pre",3.5,NA
+"COS05","ses-02",3,"post",NA,0.2
+"COS05","ses-03",3,"short-term FU",NA,7.4
+"COS05","ses-04",3,"long-term FU",NA,41.9
+"COS06","ses-01",0,"pre",5.3,NA
+"COS06","ses-02",0,"short-term FU",NA,7.2
+"COS06","ses-03",0,"long-term FU",NA,35.9
+"COS07","ses-01",0,"pre",5.5,NA
+"COS07","ses-02",0,"short-term FU",NA,5.2
+"COS07","ses-03",0,"long-term FU",NA,20.1
+"COS07","ses-03",1,"pre",5.8,NA
+"COS07","ses-04",1,"short-term FU",NA,5
+"COS08","ses-01",2,"pre",1.5,NA
+"COS08","ses-02",2,"post",NA,0.1
+"COS08","ses-03",2,"short-term FU",NA,5.9
+"COS08","ses-04",2,"long-term FU",NA,18.4
+"COS08","ses-04",3,"pre",1,NA
+"COS08","ses-05",3,"short-term FU",NA,5.6
+"COS08","ses-06",3,"long-term FU",NA,71.1
+"COS09","ses-01",0,"pre",4.5,NA
+"COS09","ses-02",0,"post",NA,0.2
+"COS09","ses-03",0,"short-term FU",NA,6.8
+"COS09","ses-04",0,"long-term FU",NA,43.4
+"COS10","ses-01",2,"pre",1.8,NA
+"COS10","ses-02",2,"short-term FU",NA,5.3
+"COS10","ses-03",2,"long-term FU",NA,30.2
